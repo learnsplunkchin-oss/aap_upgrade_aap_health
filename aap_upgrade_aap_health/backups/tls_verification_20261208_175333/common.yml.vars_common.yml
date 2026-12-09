@@ -1,0 +1,10 @@
+---
+# AAP health collector configuration.
+aap_health_base_url: "https://192.168.1.202"
+aap_health_activity_days: 30
+aap_health_page_size: 200
+aap_health_request_timeout: 30
+aap_health_verify_tls: false
+aap_health_ca_cert: ""
+aap_health_output_dir: "/home/salocal/aap_upgrade_aap_health/reports"
+aap_health_data_dir: "/home/salocal/aap_upgrade_aap_health/data"

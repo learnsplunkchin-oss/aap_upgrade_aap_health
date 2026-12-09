@@ -1,0 +1,1 @@
+"""AAP API resource collectors."""

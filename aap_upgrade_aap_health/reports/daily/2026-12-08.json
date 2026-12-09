@@ -1,0 +1,269 @@
+{
+  "collection": {
+    "controller": {
+      "hosts": {
+        "collected_count": 4,
+        "complete": true,
+        "error": null,
+        "reported_count": 4,
+        "status": "COLLECTED"
+      },
+      "instance_groups": {
+        "collected_count": 2,
+        "complete": true,
+        "error": null,
+        "reported_count": 2,
+        "status": "COLLECTED"
+      },
+      "instances": {
+        "collected_count": 1,
+        "complete": true,
+        "error": null,
+        "reported_count": 1,
+        "status": "COLLECTED"
+      },
+      "inventories": {
+        "collected_count": 2,
+        "complete": true,
+        "error": null,
+        "reported_count": 2,
+        "status": "COLLECTED"
+      },
+      "job_templates": {
+        "collected_count": 6,
+        "complete": true,
+        "error": null,
+        "reported_count": 6,
+        "status": "COLLECTED"
+      },
+      "jobs": {
+        "collected_count": 0,
+        "complete": true,
+        "error": null,
+        "reported_count": 0,
+        "status": "COLLECTED"
+      },
+      "organizations": {
+        "collected_count": 2,
+        "complete": true,
+        "error": null,
+        "reported_count": 2,
+        "status": "COLLECTED"
+      },
+      "ping": {
+        "collected_count": null,
+        "complete": null,
+        "error": null,
+        "reported_count": null,
+        "status": "COLLECTED"
+      },
+      "project_updates": {
+        "collected_count": 8,
+        "complete": true,
+        "error": null,
+        "reported_count": 8,
+        "status": "COLLECTED"
+      },
+      "projects": {
+        "collected_count": 3,
+        "complete": true,
+        "error": null,
+        "reported_count": 3,
+        "status": "COLLECTED"
+      },
+      "teams": {
+        "collected_count": 0,
+        "complete": true,
+        "error": null,
+        "reported_count": 0,
+        "status": "COLLECTED"
+      },
+      "users": {
+        "collected_count": 1,
+        "complete": true,
+        "error": null,
+        "reported_count": 1,
+        "status": "COLLECTED"
+      },
+      "workflow_job_templates": {
+        "collected_count": 0,
+        "complete": true,
+        "error": null,
+        "reported_count": 0,
+        "status": "COLLECTED"
+      },
+      "workflow_jobs": {
+        "collected_count": 0,
+        "complete": true,
+        "error": null,
+        "reported_count": 0,
+        "status": "COLLECTED"
+      }
+    },
+    "metrics_status": "COLLECTED"
+  },
+  "collection_time": "2026-12-08T23:19:16.922520+00:00",
+  "health": {
+    "activity_message": "No job or workflow executions were returned within the configured activity window. This does not establish that the AAP environment is healthy or has never run jobs.",
+    "activity_status": "NO_ACTIVITY",
+    "finding_count": 0,
+    "findings": [],
+    "overall_status": "NO_FINDINGS"
+  },
+  "platform": {
+    "base_url": "https://192.168.1.202",
+    "product": "Ansible Automation Platform"
+  },
+  "recommendations": [],
+  "schema_version": "1.0",
+  "statistics": {
+    "jobs": {
+      "completed": 0,
+      "completed_count": 0,
+      "daily_trend": [],
+      "duration": {
+        "average_seconds": null,
+        "count": 0,
+        "maximum_seconds": null
+      },
+      "failed": 0,
+      "running": 0,
+      "status_counts": {},
+      "success_rate_percent": null,
+      "successful": 0,
+      "top_failed_templates": [],
+      "top_successful_projects": [],
+      "top_successful_templates": [],
+      "total": 0
+    },
+    "project_updates": {
+      "daily_trend": [
+        {
+          "date": "2026-11-20",
+          "failed": 1,
+          "other": 0,
+          "running": 0,
+          "successful": 5,
+          "total": 6
+        },
+        {
+          "date": "2026-11-22",
+          "failed": 0,
+          "other": 0,
+          "running": 0,
+          "successful": 2,
+          "total": 2
+        }
+      ],
+      "failed": 1,
+      "status_counts": {
+        "failed": 1,
+        "successful": 7
+      },
+      "successful": 7,
+      "total": 8
+    },
+    "resources": {
+      "hosts": {
+        "collected": 4,
+        "complete": true,
+        "disabled": 0,
+        "enabled": 4,
+        "status": "COLLECTED",
+        "total": 4
+      },
+      "instance_groups": {
+        "collected": 2,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 2
+      },
+      "instances": {
+        "collected": 1,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 1
+      },
+      "inventories": {
+        "collected": 2,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 2
+      },
+      "job_templates": {
+        "collected": 6,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 6
+      },
+      "jobs": {
+        "collected": 0,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 0
+      },
+      "organizations": {
+        "collected": 2,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 2
+      },
+      "project_updates": {
+        "collected": 8,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 8
+      },
+      "projects": {
+        "collected": 3,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 3
+      },
+      "teams": {
+        "collected": 0,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 0
+      },
+      "users": {
+        "active": 0,
+        "collected": 1,
+        "complete": true,
+        "inactive": 0,
+        "status": "COLLECTED",
+        "total": 1
+      },
+      "workflow_job_templates": {
+        "collected": 0,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 0
+      },
+      "workflow_jobs": {
+        "collected": 0,
+        "complete": true,
+        "status": "COLLECTED",
+        "total": 0
+      }
+    },
+    "workflows": {
+      "completed": 0,
+      "completed_count": 0,
+      "daily_trend": [],
+      "duration": {
+        "average_seconds": null,
+        "count": 0,
+        "maximum_seconds": null
+      },
+      "failed": 0,
+      "running": 0,
+      "status_counts": {},
+      "success_rate_percent": null,
+      "successful": 0,
+      "top_failed_templates": [],
+      "top_successful_templates": [],
+      "total": 0
+    }
+  }
+}

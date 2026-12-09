@@ -1,0 +1,13 @@
+---
+- name: Collect AAP operational health
+  hosts: health_collector
+  connection: local
+  gather_facts: false
+  become: false
+
+  vars_files:
+    - vars/common.yml
+    - vars/vault.yml
+
+  roles:
+    - role: aap_health_collect

@@ -1,0 +1,65 @@
+---
+- name: validate collection configuration
+  ansible.builtin.assert:
+    that:
+      - aap_health_base_url is match('^https://')
+      - aap_health_api_token is defined
+      - aap_health_api_token | length > 0
+      - aap_health_activity_days | int > 0
+      - aap_health_page_size | int > 0
+      - aap_health_request_timeout | int > 0
+    fail_msg: >-
+      AAP collection configuration is invalid.
+      Check the HTTPS URL, Vault token, TLS verification and collection limits.
+    quiet: true
+
+- name: check optional CA certificate
+  ansible.builtin.stat:
+    path: "{{ aap_health_ca_cert }}"
+  register: aap_health_collect_ca_stat
+  when: aap_health_ca_cert | length > 0
+
+- name: validate optional CA certificate
+  ansible.builtin.assert:
+    that:
+      - aap_health_collect_ca_stat.stat.exists
+      - aap_health_collect_ca_stat.stat.isreg
+    fail_msg: "The configured CA certificate does not exist or is not a regular file."
+    quiet: true
+  when: aap_health_ca_cert | length > 0
+
+- name: run read-only AAP health collection
+  ansible.builtin.command:
+    argv:
+      - "{{ aap_health_collect_python }}"
+      - "-m"
+      - "aap_health.cli"
+      - "{{ aap_health_collect_command }}"
+      - "--base-url"
+      - "{{ aap_health_base_url }}"
+      - "--activity-days"
+      - "{{ aap_health_activity_days | string }}"
+      - "--page-size"
+      - "{{ aap_health_page_size | string }}"
+      - "--timeout"
+      - "{{ aap_health_request_timeout | string }}"
+      - "--output-dir"
+      - "{{ aap_health_output_dir }}"
+      - "--data-dir"
+      - "{{ aap_health_data_dir }}"
+      - "--ca-cert"
+      - "{{ aap_health_ca_cert }}"
+      - "{{ '--verify-tls' if aap_health_verify_tls | bool else '--no-verify-tls' }}"
+  args:
+    chdir: "{{ aap_health_collect_project_root }}"
+  environment:
+    AAP_API_TOKEN: "{{ aap_health_api_token }}"
+    PYTHONPATH: "{{ aap_health_collect_project_root }}/src"
+  register: aap_health_collect_result
+  changed_when: true
+  failed_when: aap_health_collect_result.rc != 0
+  no_log: true
+
+- name: report collection completion
+  ansible.builtin.debug:
+    msg: "AAP health collection completed. Review the daily and latest reports."

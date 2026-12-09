@@ -1,0 +1,131 @@
+{
+  "collection_time": "2026-12-08T22:46:24.426029+00:00",
+  "controller": {
+    "hosts": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "instance_groups": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "instances": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "inventories": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "job_templates": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "jobs": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "organizations": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "ping": {
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "status": "UNAVAILABLE"
+    },
+    "project_updates": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "projects": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "teams": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "users": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "workflow_job_templates": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    },
+    "workflow_jobs": {
+      "collected_count": 0,
+      "complete": false,
+      "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+      "pages": 0,
+      "reported_count": null,
+      "results": [],
+      "status": "UNAVAILABLE"
+    }
+  },
+  "metrics": {
+    "error": "AAP API connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)",
+    "metrics": {},
+    "status": "UNAVAILABLE"
+  }
+}

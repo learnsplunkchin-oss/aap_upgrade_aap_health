@@ -1,0 +1,4 @@
+---
+aap_health_collect_project_root: "/home/salocal/aap_upgrade_aap_health"
+aap_health_collect_python: "python3"
+aap_health_collect_command: "daily-check"
